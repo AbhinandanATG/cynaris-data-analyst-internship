@@ -1,0 +1,7 @@
+order_id,customer_id,order_date,status,shipping_city,discount_pct,notes
+1001,101,2026-09-02,Completed,Bengaluru,10.0,Annual renewal
+1003,103,2026-09-15,Completed,Mumbai,5.0,Priority onboarding
+1006,106,2026-10-12,Completed,Chennai,15.0,Multi-seat discount
+1008,108,2026-11-04,Shipped,Ahmedabad,7.5,Follow up after delivery
+1009,101,2026-11-18,Completed,Bengaluru,10.0,Q4 hardware expansion
+1011,106,2026-12-05,Completed,Chennai,12.0,Training bundle
