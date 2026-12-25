@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parent
 DB_PATH = ROOT / "sample_sales.db"
 DAY1_SQL = ROOT / "week-1" / "day-1" / "queries_day1.sql"
 DAY2_SQL = ROOT / "week-1" / "day-2" / "queries_day2.sql"
+DAY3_SQL = ROOT / "week-1" / "day-3" / "queries_day3.sql"
+DAY4_SQL = ROOT / "week-1" / "day-4" / "queries_day4.sql"
 DAY1_CSV = ROOT / "week-1" / "day-1" / "sales_export_day1.csv"
 
 
@@ -66,8 +68,10 @@ def main() -> None:
     with sqlite3.connect(DB_PATH) as conn:
         run_suite(conn, DAY1_SQL, export_query_index=10)
         run_suite(conn, DAY2_SQL)
+        run_suite(conn, DAY3_SQL)
+        run_suite(conn, DAY4_SQL)
 
-    print("\nAll Week 1 Day 1 & Day 2 queries executed successfully!")
+    print("\nAll Week 1 Days 1-4 SQL queries executed successfully!")
 
 
 if __name__ == "__main__":
